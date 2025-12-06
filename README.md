@@ -1,0 +1,1 @@
+# TicAni-yo-naltiruvchi
